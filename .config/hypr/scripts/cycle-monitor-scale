@@ -1,0 +1,8 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+monitor=$(hyprctl monitors -j | jq -r '.[] | select(.focused == true) | .name')
+scale=$(hyprctl monitors -j | jq -r '.[] | select(.focused == true) | .scale')
+next=$(awk -v scale="$scale" 'BEGIN { if (scale < 1.125) print "1.25"; else if (scale < 1.375) print "1.5"; else if (scale < 1.75) print "2"; else print "1" }')
+
+hyprctl keyword monitor "$monitor,preferred,auto,$next"

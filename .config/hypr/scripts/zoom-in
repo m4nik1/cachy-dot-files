@@ -1,0 +1,7 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+current=$(hyprctl getoption cursor:zoom_factor -j | jq -r '.float // .int // 1')
+next=$(awk -v current="$current" 'BEGIN { value = current + 0.25; if (value > 3) value = 3; printf "%.2f", value }')
+
+hyprctl keyword cursor:zoom_factor "$next"

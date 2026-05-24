@@ -1,0 +1,19 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+choice=$(printf '%s\n' \
+  'Applications' \
+  'Reload Hyprland' \
+  'Restart Waybar' \
+  'Open Terminal' \
+  'Open Files' \
+  'System Menu' | rofi -dmenu -p 'Control')
+
+case "$choice" in
+  'Applications') rofi -show drun ;;
+  'Reload Hyprland') hyprctl reload ;;
+  'Restart Waybar') pkill waybar || true; waybar >/tmp/waybar.log 2>&1 & ;;
+  'Open Terminal') ghostty ;;
+  'Open Files') dolphin ;;
+  'System Menu') "$HOME/.config/hypr/scripts/system-menu" ;;
+esac

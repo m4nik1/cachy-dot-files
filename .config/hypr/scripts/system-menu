@@ -1,0 +1,17 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+choice=$(printf '%s\n' \
+  'Lock' \
+  'Suspend' \
+  'Reboot' \
+  'Shutdown' \
+  'Log out' | rofi -dmenu -p 'System')
+
+case "$choice" in
+  'Lock') loginctl lock-session ;;
+  'Suspend') systemctl suspend ;;
+  'Reboot') systemctl reboot ;;
+  'Shutdown') systemctl poweroff ;;
+  'Log out') hyprctl dispatch exit ;;
+esac

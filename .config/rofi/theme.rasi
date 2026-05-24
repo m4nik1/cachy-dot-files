@@ -1,0 +1,127 @@
+* {
+    bg: #0b0b0df2;
+    bg-alt: #111113ff;
+    bg-hover: #18181bff;
+    fg: #eeeeeeff;
+    muted: #9f9f9fff;
+    border: #27272aff;
+    accent: #e68e0dff;
+    accent-soft: #2b2115ff;
+
+    font: "JetBrainsMono Nerd Font 12";
+    background-color: transparent;
+    text-color: @fg;
+}
+
+window {
+    width: 720px;
+    border: 1px;
+    border-color: @border;
+    border-radius: 18px;
+    background-color: @bg;
+    padding: 0;
+}
+
+mainbox {
+    background-color: transparent;
+    padding: 18px;
+    spacing: 14px;
+}
+
+inputbar {
+    background-color: @bg-alt;
+    border: 1px;
+    border-color: @border;
+    border-radius: 999px;
+    padding: 10px 14px;
+    spacing: 10px;
+}
+
+prompt {
+    text-color: @accent;
+    font: "JetBrainsMono Nerd Font Bold 12";
+}
+
+entry {
+    placeholder: "Search apps";
+    placeholder-color: @muted;
+    cursor: text;
+}
+
+message {
+    background-color: @bg-alt;
+    border: 1px;
+    border-color: @border;
+    border-radius: 12px;
+    padding: 10px;
+}
+
+textbox {
+    text-color: @muted;
+}
+
+listview {
+    lines: 8;
+    columns: 1;
+    fixed-height: true;
+    scrollbar: false;
+    cycle: true;
+    spacing: 6px;
+    background-color: transparent;
+}
+
+element {
+    background-color: transparent;
+    border: 1px;
+    border-color: transparent;
+    border-radius: 12px;
+    padding: 9px 11px;
+    spacing: 12px;
+}
+
+element normal.normal {
+    background-color: transparent;
+    text-color: @fg;
+}
+
+element alternate.normal {
+    background-color: transparent;
+    text-color: @fg;
+}
+
+element selected.normal {
+    background-color: @accent-soft;
+    border-color: @accent;
+    text-color: @fg;
+}
+
+element-icon {
+    size: 24px;
+    background-color: transparent;
+}
+
+element-text {
+    background-color: transparent;
+    text-color: inherit;
+    vertical-align: 0.5;
+}
+
+mode-switcher {
+    background-color: transparent;
+    spacing: 8px;
+}
+
+button {
+    background-color: @bg-alt;
+    border: 1px;
+    border-color: @border;
+    border-radius: 999px;
+    padding: 7px 14px;
+    text-color: @muted;
+}
+
+button selected {
+    background-color: @accent-soft;
+    border-color: @accent;
+    text-color: @fg;
+}

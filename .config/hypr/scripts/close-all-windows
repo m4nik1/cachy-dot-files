@@ -1,0 +1,6 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+hyprctl clients -j | jq -r '.[].address' | while read -r address; do
+  hyprctl dispatch closewindow "address:$address" || true
+done

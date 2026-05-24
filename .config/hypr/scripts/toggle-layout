@@ -1,0 +1,10 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+current=$(hyprctl getoption general:layout -j | jq -r '.str // "dwindle"')
+
+if [ "$current" = "dwindle" ]; then
+  hyprctl keyword general:layout master
+else
+  hyprctl keyword general:layout dwindle
+fi
