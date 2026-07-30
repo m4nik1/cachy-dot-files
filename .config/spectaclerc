@@ -1,0 +1,13 @@
+[General]
+ocrLanguages=afr
+
+[GuiConfig]
+captureMode=5
+includePointer=true
+
+[ImageSave]
+lastImageSaveLocation=file:///tmp/claude-1000/-home-manik/4392cf1b-3b14-4a7a-b2aa-7e0db0017956/scratchpad/dock.png
+translatedScreenshotsFolder=Screenshots
+
+[VideoSave]
+translatedScreencastsFolder=Screencasts

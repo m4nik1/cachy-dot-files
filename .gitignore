@@ -1,0 +1,28 @@
+# Application profiles, authentication state, and generated runtime data.
+.config/Code/
+.config/Cursor/
+.config/Lightcode Alpha/
+.config/codex-backups/
+.config/cursor/
+.config/dconf/
+.config/discord/
+.config/google-chrome-for-testing/
+.config/kdeconnect/
+.config/libaccounts-glib/
+.config/lightcode/
+.config/mozilla/
+.config/net.imput.helium/
+.config/opencode/
+.config/privateinternetaccess/
+.config/pulse/
+.config/session/
+.config/spotify/Users/
+.config/transmission/
+.config/org.gnome.Ptyxis/
+
+# Backups and temporary files are not portable configuration.
+__pycache__/
+*.pyc
+*.bak.*
+*.log
+*.tmp

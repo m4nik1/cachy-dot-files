@@ -29,6 +29,7 @@ window#waybar {
 #bluetooth,
 #network,
 #pulseaudio,
+#custom-coding-usage,
 #memory,
 #cpu {
   background: #111111;
@@ -61,9 +62,20 @@ window#waybar {
 #bluetooth,
 #network,
 #pulseaudio,
+#custom-coding-usage,
 #memory,
 #cpu {
   min-width: 12px;
+}
+
+#custom-coding-usage.active {
+  color: #ffffff;
+  border-color: #2b2b2b;
+}
+
+#custom-coding-usage.unknown {
+  color: #9f9f9f;
+  border-style: dashed;
 }
 
 #workspaces button {
@@ -106,6 +118,7 @@ window#waybar {
 #bluetooth:hover,
 #network:hover,
 #pulseaudio:hover,
+#custom-coding-usage:hover,
 #memory:hover,
 #cpu:hover {
   background: #171717;

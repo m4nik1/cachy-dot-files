@@ -1,0 +1,10 @@
+[LegacySession: saved at previous logout]
+count=0
+
+[Session: saved at previous logout]
+clientId1=1013bf614aca000177794057400000031470001
+count=1
+program1=/opt/piavpn/bin/pia-client
+restartCommand1=/opt/piavpn/bin/pia-client,-session,1013bf614aca000177794057400000031470001_1783990122_743438
+restartStyleHint1=0
+userId1=manik

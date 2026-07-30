@@ -7,7 +7,7 @@
 
   "modules-left": ["custom/menu", "hyprland/workspaces", "hyprland/window"],
   "modules-center": ["clock"],
-  "modules-right": ["tray", "bluetooth", "network", "pulseaudio", "memory", "cpu"],
+  "modules-right": ["tray", "bluetooth", "network", "pulseaudio", "custom/coding-usage", "memory", "cpu"],
 
   "custom/menu": {
     "format": "󰣇",
@@ -94,6 +94,15 @@
     "scroll-step": 5,
     "on-click": "pavucontrol",
     "on-click-right": "wpctl set-mute @DEFAULT_AUDIO_SINK@ toggle"
+  },
+
+  "custom/coding-usage": {
+    "exec": "~/.config/waybar/scripts/coding-plans-usage.py",
+    "return-type": "json",
+    "interval": 30,
+    "format": "{}",
+    "tooltip": true,
+    "on-click": "~/.config/waybar/scripts/coding-plans-usage.py --menu"
   },
 
   "memory": {
